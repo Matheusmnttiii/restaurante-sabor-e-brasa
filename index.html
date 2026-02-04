@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sabor & Brasa | Restaurante</title>
+  <meta name="description" content="Restaurante Sabor & Brasa — cardápio digital, reserva e pedidos pelo WhatsApp." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#inicio" aria-label="Ir para o início">
+        <span class="brand__logo">S&B</span>
+        <span class="brand__text">
+          <strong>Sabor & Brasa</strong>
+          <small>Grelhados • Massas • Drinks</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="btn btn--ghost navToggle" type="button" aria-expanded="false" aria-controls="mobileNav">
+        Menu
+      </button>
+    </div>
+
+    <div id="mobileNav" class="mobileNav container" hidden>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="pill">✨ Cardápio digital + pedido rápido</span>
+          <h1>Comida de verdade, <span class="accent">fogo alto</span> e sabor marcante.</h1>
+          <p>
+            Veja o cardápio, escolha seus pratos e peça direto no WhatsApp.
+            Ideal para quem quer comer bem sem complicação.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn" href="#cardapio">Ver cardápio</a>
+            <a class="btn btn--soft" id="btnWhatsHero" href="#" target="_blank" rel="noopener">
+              Pedir no WhatsApp
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>4,8 ★</strong>
+              <span>Avaliação média</span>
+            </div>
+            <div class="stat">
+              <strong>25–35 min</strong>
+              <span>Tempo médio</span>
+            </div>
+            <div class="stat">
+              <strong>Ter–Dom</strong>
+              <span>18h às 23h</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card" role="img" aria-label="Foto ilustrativa de prato do restaurante">
+          <div class="hero__cardTop">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+          <div class="hero__cardBody">
+            <div class="plate"></div>
+            <div class="plateShadow"></div>
+            <div class="miniInfo">
+              <strong>Combo Brasa</strong>
+              <span>+ batata rústica e molho da casa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cardapio" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Cardápio</h2>
+          <p>Filtre por categoria e monte seu pedido.</p>
+        </div>
+
+        <div class="menuTools">
+          <div class="tabs" role="tablist" aria-label="Categorias do cardápio">
+            <button class="tab is-active" type="button" data-category="todos" role="tab" aria-selected="true">Todos</button>
+            <button class="tab" type="button" data-category="grelhados" role="tab">Grelhados</button>
+            <button class="tab" type="button" data-category="massas" role="tab">Massas</button>
+            <button class="tab" type="button" data-category="entradas" role="tab">Entradas</button>
+            <button class="tab" type="button" data-category="bebidas" role="tab">Bebidas</button>
+            <button class="tab" type="button" data-category="sobremesas" role="tab">Sobremesas</button>
+          </div>
+
+          <div class="search">
+            <input id="searchInput" type="search" placeholder="Buscar no cardápio (ex: picanha, suco...)" />
+          </div>
+        </div>
+
+        <div id="menuGrid" class="grid" aria-live="polite"></div>
+
+        <div class="cart">
+          <div class="cart__head">
+            <h3>Seu pedido</h3>
+            <button class="btn btn--ghost" id="clearCart" type="button">Limpar</button>
+          </div>
+
+          <div id="cartItems" class="cart__items">
+            <p class="muted">Adicione itens para aparecerem aqui.</p>
+          </div>
+
+          <div class="cart__footer">
+            <div class="cart__total">
+              <span>Total</span>
+              <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+
+            <a class="btn" id="btnWhatsCart" href="#" target="_blank" rel="noopener">
+              Finalizar no WhatsApp
+            </a>
+
+            <small class="muted">
+              * Preços demonstrativos. Troque os valores e itens como quiser.
+            </small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section section--alt">
+      <div class="container twoCols">
+        <div>
+          <h2>Sobre</h2>
+          <p>
+            O <strong>Sabor & Brasa</strong> nasceu do simples: grelha, ingredientes de qualidade
+            e um toque autoral. A proposta é servir bem, rápido e com um atendimento direto.
+          </p>
+          <ul class="list">
+            <li>✅ Opções para compartilhar</li>
+            <li>✅ Pratos clássicos e combos</li>
+            <li>✅ Pedido fácil pelo WhatsApp</li>
+          </ul>
+        </div>
+
+        <div class="infoCard">
+          <h3>Horário</h3>
+          <p><strong>Terça a Domingo</strong> — 18h às 23h</p>
+          <h3>Endereço</h3>
+          <p>Rua Exemplo, 123 — Centro</p>
+          <h3>Entrega</h3>
+          <p>Retirada e delivery (taxa varia por região)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <div class="container twoCols">
+        <div>
+          <h2>Contato</h2>
+          <p>Quer reservar ou tirar dúvidas? Fala com a gente.</p>
+
+          <div class="contactList">
+            <a id="contactWhats" class="contactItem" href="#" target="_blank" rel="noopener">
+              <span class="contactIcon">WA</span>
+              <span>
+                <strong>WhatsApp</strong>
+                <small>Resposta rápida</small>
+              </span>
+            </a>
+
+            <a class="contactItem" href="mailto:contato@saborebrasa.com">
+              <span class="contactIcon">@</span>
+              <span>
+                <strong>E-mail</strong>
+                <small>contato@saborebrasa.com</small>
+              </span>
+            </a>
+
+            <a class="contactItem" href="#inicio">
+              <span class="contactIcon">⌂</span>
+              <span>
+                <strong>Voltar ao topo</strong>
+                <small>Início</small>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <form class="form" onsubmit="return false;">
+          <h3>Mensagem rápida</h3>
+          <label>
+            Seu nome
+            <input id="leadName" type="text" placeholder="Ex: Matheus" />
+          </label>
+          <label>
+            O que você quer?
+            <textarea id="leadMsg" rows="4" placeholder="Ex: Quero reservar uma mesa para 2 pessoas às 20h."></textarea>
+          </label>
+          <button class="btn btn--soft" id="sendLead" type="button">Enviar pelo WhatsApp</button>
+          <small class="muted">Isso abre o WhatsApp com a mensagem pronta.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="floatingWA" id="floatingWA" href="#" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+    WhatsApp
+  </a>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Sabor & Brasa</span>
+      <span class="muted">Feito por Matheus • HTML/CSS/JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
